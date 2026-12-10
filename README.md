@@ -1,9 +1,11 @@
 # Arnon Bruno V.
 
-**AI Engineer and PhD Candidate in Artificial Intelligence**  
+**AI Research Scientist and Engineer · PhD in Computer Science**<br>
 Federal University of Paraná, Curitiba, Brazil  
 
-I'm a passionate AI researcher, PhD candidate, and Principal AI Engineer specializing in Artificial Intelligence. My expertise lies in Neural Networks, Deep Learning, AI Agents, and Autonomous Control Systems, with a strong focus on applying AI to solve real-world energy consumption problems.
+[Current website and research portfolio](https://arnonbruno.ai)
+
+I'm an AI researcher and engineer with a PhD in Computer Science. My work spans neural networks, deep learning, AI agents, and autonomous control systems, including energy-efficient transportation.
 Currently, my research revolves around developing a neural network controller for heavy-duty vehicle gearboxes using differentiable programming, optimizing energy efficiency in transportation.
 Beyond academia, I have hands-on experience in AI applications across industries, having worked as a Senior Data Scientist at Volvo Trucks, a Senior Data Analytics Advisor at ExxonMobil, and a Senior Data Scientist at Junto Seguros.
 I’m also passionate about AI education, serving as a Teaching Assistant for AI-focused courses at the University of Chicago and Brown University - School of Professional Studies, where I help bridge the gap between AI research and business applications.
@@ -12,7 +14,7 @@ I strongly believe in leveraging AI to optimize energy use and drive impactful i
 ---
 
 ## 🎓 **Education**
-- **PhD in Artificial Intelligence** (in progress)  
+- **PhD in Computer Science**<br>
   Federal University of Paraná, Curitiba, Brazil  
   - Research: Neural Network Controllers and Autonomous Systems
 
